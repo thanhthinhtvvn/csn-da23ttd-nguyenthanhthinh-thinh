@@ -1,0 +1,23 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.log
+
+# Ignore sensitive config files (if any)
+# config.php (uncomment if contains sensitive data)
+
+# Ignore uploaded files that might be large
+# uploads/*
+# !uploads/.gitkeep
+
+# Ignore database backups
+*.sql.backup
+*.sql.bak

@@ -1,0 +1,9 @@
+# Tự động chuyển hướng từ .html sang .php nếu file .php tồn tại
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)\.html$ $1.php [L,R=301]
+
+# Hoặc nếu truy cập file .html, tự động dùng file .php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.*)\.html$ $1.php [L]
