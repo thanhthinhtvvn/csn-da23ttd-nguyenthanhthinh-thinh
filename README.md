@@ -97,15 +97,6 @@ CSN/
 - **Upload hình ảnh** sản phẩm
 - **Session management** bảo mật
 
-## 🤝 Đóng góp
-Mọi đóng góp đều được chào đón! Hãy tạo Pull Request hoặc Issue.
-
-## 📄 License
-MIT License - Xem file LICENSE để biết thêm chi tiết.
-
 ## 📞 Liên hệ
-- **Email:** [your-email@example.com]
-- **GitHub:** [your-github-username]
-
----
-⭐ **Nếu dự án hữu ích, hãy cho một star nhé!** ⭐
+- **Email: [nguyenthanhthinh078@gmail.com]
+- **GitHub: [nguyenthanhthinh078@gmail.com]
